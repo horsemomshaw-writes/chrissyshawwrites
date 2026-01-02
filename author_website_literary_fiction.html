@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chrissy Shaw | Literary Fiction</title>
+  <meta name="description" content="Chrissy Shaw is a literary fiction author. Explore her novel, writing, and subscribe to her mailing list." />
+  <style>
+    :root {
+      --bg: #faf9f7;
+      --text: #1f2933;
+      --muted: #6b7280;
+      --accent: #7c3aed;
+      --max-width: 900px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, 'Times New Roman', serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 2.5rem 1.5rem;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    .logo {
+      font-weight: bold;
+      letter-spacing: 0.05em;
+      font-size: 1.1rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    section { margin-bottom: 5rem; }
+
+    h1, h2, h3 {
+      font-weight: normal;
+      line-height: 1.3;
+    }
+
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 1.8rem; margin-bottom: 1rem; }
+
+    .hero p {
+      max-width: 600px;
+      font-size: 1.1rem;
+      color: var(--muted);
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.6rem 1.2rem;
+      border: 1px solid var(--text);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .button:hover {
+      background: var(--text);
+      color: white;
+    }
+
+    .book {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .book-cover {
+      width: 100%;
+      border: 1px solid #e5e7eb;
+    }
+
+    .muted { color: var(--muted); }
+
+    .signup {
+      background: #f3f4f6;
+      padding: 2.5rem;
+    }
+
+    .signup input {
+      padding: 0.6rem;
+      width: 250px;
+      max-width: 100%;
+      margin-right: 0.5rem;
+      border: 1px solid #d1d5db;
+    }
+
+    .signup button {
+      padding: 0.6rem 1rem;
+      border: none;
+      background: var(--accent);
+      color: white;
+      cursor: pointer;
+    }
+
+    footer {
+      border-top: 1px solid #e5e7eb;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 700px) {
+      .book {
+        grid-template-columns: 1fr;
+      }
+      nav div { display: flex; flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="logo" href="#home">CHRISSY SHAW</a>
+    <div>
+      <a href="#books">Books</a>
+      <a href="#about">About</a>
+      <a href="#blog">News</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section id="home" class="hero">
+    <h1>Literary Fiction by Chrissy Shaw</h1>
+    <p>
+      Chrissy Shaw writes literary fiction exploring memory, intimacy, and the quiet fractures beneath ordinary lives.
+    </p>
+    <a class="button" href="#books">View the Novel</a>
+  </section>
+
+  <section id="books">
+    <h2>Books</h2>
+    <div class="book">
+      <img src="book-cover.jpg" alt="Book cover" class="book-cover" />
+      <div>
+        <h3>Book Title Here</h3>
+        <p class="muted">Literary Fiction</p>
+        <p>
+          A brief, compelling description of your novel goes here. Focus on emotional stakes, atmosphere, and what makes the book distinctive rather than plot summary.
+        </p>
+        <a class="button" href="https://www.amazon.com" target="_blank">Buy on Amazon</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="signup">
+    <h2>Join the Mailing List</h2>
+    <p class="muted">
+      Occasional updates on new writing, releases, and events. No spam.
+    </p>
+    <!-- Replace action URL with your Mailchimp / ConvertKit form -->
+    <form>
+      <input type="email" placeholder="Your email address" required />
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <section id="about">
+    <h2>About the Author</h2>
+    <p>
+      Chrissy Shaw is a literary fiction writer whose work focuses on interior lives, emotional restraint, and the spaces between what is spoken and what is felt. Her debut novel is available on Amazon.
+    </p>
+    <p>
+      She lives in Canada and is currently working on her next book.
+    </p>
+  </section>
+
+  <section id="blog">
+    <h2>News & Writing</h2>
+    <p class="muted">
+      Updates, essays, and announcements will appear here.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      For reader mail, media inquiries, or events:
+    </p>
+    <p>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  © <span id="year"></span> Chrissy Shaw
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
